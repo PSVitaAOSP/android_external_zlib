@@ -8,6 +8,10 @@
 #ifndef ZCONF_H
 #define ZCONF_H
 
+// ANDROID CHNAGE: Upstream chromium renames all the functions; we don't want
+// that.
+#define CHROMIUM_ZLIB_NO_CHROMECONF
+
 /*
  * This library is also built as a part of AOSP, which does not need to include
  * chromeconf.h. This config does not want chromeconf.h, so it can set this
