@@ -13,12 +13,12 @@ third_party {
   }
   last_upgrade_date {
     year: 2026
-    month: 3
-    day: 9
+    month: 9
+    day: 25
   }
   identifier {
     type: "Git"
     value: "https://chromium.googlesource.com/chromium/src/third_party/zlib/"
-    version: "b80f1d1e5256ac25f6aea3f31f13d458981cb1f9"
+    version: "456ae730017b9b4bd3371927abc82627fd51feef"
   }
 }
