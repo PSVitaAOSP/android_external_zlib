@@ -138,12 +138,18 @@ cc_defaults {
         },
         linux_arm64: {
             cflags: ["-DARMV8_OS_LINUX"],
+            // cpu_features.c: pthread_once
+            host_ldlibs: ["-lpthread"],
         },
         linux_x86: {
             cflags: ["-DX86_NOT_WINDOWS"],
+            // cpu_features.c: pthread_once
+            host_ldlibs: ["-lpthread"],
         },
         linux_x86_64: {
             cflags: ["-DX86_NOT_WINDOWS"],
+            // cpu_features.c: pthread_once
+            host_ldlibs: ["-lpthread"],
         },
         darwin: {
             cflags: ["-DX86_NOT_WINDOWS"],
