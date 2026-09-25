@@ -202,6 +202,12 @@ cc_binary_host {
     ],
     static_libs: ["libz"],
     stl: "none",
+    target: {
+        linux: {
+            // libz's cpu_features.c: pthread_once; stl "none" links no libpthread
+            host_ldlibs: ["-lpthread"],
+        },
+    },
 }
 
 cc_binary {
